@@ -1,0 +1,196 @@
+body{
+    background-color: beige;
+}
+
+#topbar{
+    background-color: white;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#topbar a{
+    color:grey;
+    text-decoration: none;
+}
+
+#topbar i{
+    margin-left: 10px;
+}
+
+.margen-10-izquierda{
+    margin-left: 10px;
+}
+
+#menu{
+    padding-top:10px ;
+    padding-bottom: 10px;
+}
+
+#menu a{
+    color: black;
+    text-decoration: none;
+}
+
+.textomediano{
+    font-size:30px !important;
+    font-weight: bold;
+}
+
+#hero{
+    background-image: url('../img/fondo-gris-liso-alta-calidad_53876-124606.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+.botoncito{
+    color:gray;
+}
+
+.sombras{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+#info-extra{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.margen-arriba-y-abajo-30{
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.margen-arriba-y-abajo-60{
+    padding-bottom: 60px;
+    padding-top: 60px;
+}
+
+.margen_lados-20{
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.icono-grande{
+    font-size:50px;
+    color: #106eea;
+}
+
+.margen_lados_interior-20{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.titulo_pequeno_gris{
+    color:gray;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#about-us{
+    padding-top:130px;
+    padding-bottom:130px;
+    background-color:#f5f9ff;
+}
+
+.hero2{
+    background-color: #106eea;
+    color: white;
+    text-align: left;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.icono-grande_fondo_azul{
+    font-size: 50px;
+    color: #ffffff;
+    background-color: #106eea;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 30px;
+}
+
+.sombra_cuadrada{
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 1px 1px, rgba(9, 30, 66, 0.13) 0px 0px 1px 1px;
+}
+
+.kaushan{
+    font-family: "kaushan script", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.bitcount{
+    font-family:"bitcount grid double", system;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 400;
+    font-variation-settings:
+    "slnt" 0,
+    "CRSV"0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+.footer{
+    background-color: black;
+}
+
+footer {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+#footer {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: black;
+    color: white;
+}
+
+.contact-box {
+      background-color: #f8f9fa;
+      padding: 20px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .icon-circle {
+      background-color: #ce1212;
+      color: #fff;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .kaushan-script-regular {
+  font-family: "Kaushan Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.menu-card img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 50%; /* redondear imágenes */
+    }
+
+    .price {
+      color: #d9534f;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+.colorrojo{
+    color: #ce1212;
+}
